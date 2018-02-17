@@ -4,6 +4,8 @@ The following code is for MyMapsActivity class to display user's current locatio
 
 ![](https://github.com/Prathyushanomula/icp5/blob/master/source/o1.PNG)
 
+The following step is for creating a marker on the map and sending the latitudes and longitude details for showing the current location on the map:
+
 ![](https://github.com/Prathyushanomula/icp5/blob/master/source/op1.PNG)
 
 The following is the output:
